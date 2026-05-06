@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7F0"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true">
+
+    <!-- 顶栏：返回 + 标题 -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/backtologin_forget"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:text="← 返回"
+            android:textSize="15sp"
+            android:textColor="#4CAF50" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:gravity="center_vertical"
+            android:text="忘记密码"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32" />
+    </RelativeLayout>
+
+    <!-- 表单内容 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="30dp">
+
+            <!-- 提示文字 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="请输入信息以验证身份并重置密码"
+                android:textSize="13sp"
+                android:textColor="#888888"
+                android:layout_marginTop="4dp" />
+
+            <!-- 白色卡片表单 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_auth_card"
+                android:elevation="3dp"
+                android:orientation="vertical"
+                android:padding="22dp"
+                android:layout_marginTop="14dp">
+
+                <!-- 学号 -->
+                <EditText
+                    android:id="@+id/studentid"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="学号"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColorHint="#BBBBBB"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:background="@drawable/bg_auth_input" />
+
+
+
+                <!-- 新密码 -->
+                <EditText
+                    android:id="@+id/newpassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="新密码（至少6位）"
+                    android:inputType="textPassword"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColorHint="#BBBBBB"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:background="@drawable/bg_auth_input"
+                    android:layout_marginTop="10dp" />
+
+                <!-- 确认新密码 -->
+                <EditText
+                    android:id="@+id/confim_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="确认新密码"
+                    android:inputType="textPassword"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColorHint="#BBBBBB"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:background="@drawable/bg_auth_input"
+                    android:layout_marginTop="10dp" />
+
+                <!-- 重置按钮 -->
+                <Button
+                    android:id="@+id/resetpassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:text="重置密码"
+                    android:textColor="#FFFFFF"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_btn_primary_green"
+                    android:stateListAnimator="@null"
+                    android:layout_marginTop="18dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

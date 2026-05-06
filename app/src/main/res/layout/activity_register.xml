@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7F0"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true">
+
+    <!-- 顶栏：返回 + 标题 -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/back"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:text="← 返回"
+            android:textSize="15sp"
+            android:textColor="#4CAF50" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:gravity="center_vertical"
+            android:text="用户注册"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32" />
+    </RelativeLayout>
+
+    <!-- 表单内容 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="30dp">
+
+            <!-- 白色卡片表单 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_auth_card"
+                android:elevation="3dp"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="创建新账号"
+                    android:textColor="#2E7D32"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <!-- 学号 -->
+                <EditText
+                    android:id="@+id/studentid"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="学号"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColorHint="#BBBBBB"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:background="@drawable/bg_auth_input"
+                    android:layout_marginTop="18dp" />
+
+                <!-- 姓名 -->
+                <EditText
+                    android:id="@+id/student_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="姓名"
+                    android:inputType="textPersonName"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColorHint="#BBBBBB"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:background="@drawable/bg_auth_input"
+                    android:layout_marginTop="10dp" />
+
+
+
+                <!-- 密码 -->
+                <EditText
+                    android:id="@+id/password"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="设置密码（至少6位）"
+                    android:inputType="textPassword"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColorHint="#BBBBBB"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:background="@drawable/bg_auth_input"
+                    android:layout_marginTop="10dp" />
+
+                <!-- 确认密码 -->
+                <EditText
+                    android:id="@+id/confim_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="确认密码"
+                    android:inputType="textPassword"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColorHint="#BBBBBB"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:background="@drawable/bg_auth_input"
+                    android:layout_marginTop="10dp" />
+
+                <!-- 用户协议（CheckBox + 超链接文本） -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="10dp">
+
+                    <CheckBox
+                        android:id="@+id/cb_agreement"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="#4CAF50" />
+
+                    <TextView
+                        android:id="@+id/tv_agreement"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="已阅读并同意《用户协议》"
+                        android:textSize="12sp"
+                        android:textColor="#888888"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                </LinearLayout>
+
+                <!-- 注册按钮 -->
+                <Button
+                    android:id="@+id/register_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:text="完成注册"
+                    android:textColor="#FFFFFF"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_btn_primary_green"
+                    android:stateListAnimator="@null"
+                    android:layout_marginTop="14dp" />
+            </LinearLayout>
+
+            <!-- 返回登录 -->
+            <TextView
+                android:id="@+id/backtologin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="已有账号？返回登录 →"
+                android:textSize="14sp"
+                android:textColor="#4CAF50"
+                android:layout_gravity="center_horizontal"
+                android:paddingVertical="6dp"
+                android:layout_marginTop="18dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

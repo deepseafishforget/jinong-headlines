@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 顶部边框 1dp 灰色 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#EEEEEE" /> <!-- 边框颜色 -->
+        </shape>
+    </item>
+
+    <!-- 内容背景白色，只露出顶部 1dp 边框 -->
+    <item android:top="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" /> <!-- 控件背景色 -->
+        </shape>
+    </item>
+
+</layer-list>

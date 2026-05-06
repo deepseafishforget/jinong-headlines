@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true">
+
+    <!-- 顶部标题栏 -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:paddingHorizontal="16dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp">
+
+        <TextView
+            android:id="@+id/btn_back"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:text="← 返回"
+            android:textSize="15sp"
+            android:textColor="#4CAF50"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:gravity="center_vertical"
+            android:text="用户协议"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32" />
+    </RelativeLayout>
+
+    <!-- 协议内容区 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="32dp">
+
+            <!-- 协议卡片 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_auth_card"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="吉农头条 用户服务协议"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="#2E7D32"
+                    android:layout_gravity="center_horizontal" />
+
+                <View
+                    android:layout_width="50dp"
+                    android:layout_height="3dp"
+                    android:background="#4CAF50"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="8dp"
+                    android:alpha="0.5" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:textSize="14sp"
+                    android:layout_marginTop="18dp"
+                    android:text="欢迎您使用吉农头条！本协议是您与吉林农业科技学院校园资讯平台（以下简称&quot;本平台&quot;）之间就使用本平台服务所订立的协议。请您仔细阅读以下条款，注册或使用本平台即表示您已充分理解并同意接受本协议的全部内容。" />
+
+                <!-- 第一章 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="一、总则"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:layout_marginTop="18dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="5dp"
+                    android:textColor="#555555"
+                    android:textSize="13sp"
+                    android:layout_marginTop="8dp"
+                    android:text="1.1 本平台是面向吉林农业科技学院师生开放的校园资讯服务平台，提供新闻资讯、商品信息展示及交流功能。\n\n1.2 用户在使用本平台前应当仔细阅读并同意本协议全部条款。如您不同意本协议的任何内容，请立即停止使用。\n\n1.3 本平台有权根据业务需要不时修订、修改或补充本协议内容，修改后的协议一经公布即生效。" />
+
+                <!-- 第二章 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="二、账号管理"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:layout_marginTop="18dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="5dp"
+                    android:textColor="#555555"
+                    android:textSize="13sp"
+                    android:layout_marginTop="8dp"
+                    android:text="2.1 用户应使用真实有效的学号进行注册，并妥善保管账号和密码。因用户保管不当导致的损失由用户自行承担。\n\n2.2 每个学号仅能注册一个账号，不得恶意重复注册或盗用他人身份信息注册。\n\n2.3 用户对以其账号进行的所有行为负完全责任。如发现任何非法使用账号或安全漏洞，应立即通知平台管理员。\n\n2.4 平台有权根据法律法规要求或运营需要，对违规账号采取警告、限制功能或注销等措施。" />
+
+                <!-- 第三章 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="三、用户行为规范"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:layout_marginTop="18dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="5dp"
+                    android:textColor="#555555"
+                    android:textSize="13sp"
+                    android:layout_marginTop="8dp"
+                    android:text="3.1 用户承诺在平台上发布的信息真实、合法、准确，不传播虚假信息或误导性内容。\n\n3.2 禁止利用本平台从事任何违法活动，包括但不限于：传播违法有害信息、侵犯他人知识产权、扰乱平台秩序等。\n\n3.3 用户不得通过技术手段干扰平台的正常运行，包括但不限于恶意刷屏、攻击服务器等。\n\n3.4 尊重他人隐私权，未经授权不得公开、传播他人的个人信息。" />
+
+                <!-- 第四章 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="四、知识产权"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:layout_marginTop="18dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="5dp"
+                    android:textColor="#555555"
+                    android:textSize="13sp"
+                    android:layout_marginTop="8dp"
+                    android:text="4.1 本平台上的所有内容包括文字、图片、音视频等均受知识产权法律保护。\n\n4.2 用户在本平台发布的原创内容，其知识产权归作者所有，但用户授予本平台在全球范围内免费、非独家的使用权。\n\n4.3 未经权利人许可，任何单位和个人不得复制、转载、摘编本平台内容。" />
+
+                <!-- 第五章 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="五、免责声明"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:layout_marginTop="18dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="5dp"
+                    android:textColor="#555555"
+                    android:textSize="13sp"
+                    android:layout_marginTop="8dp"
+                    android:text="5.1 本平台按&quot;现状&quot;提供服务，不对服务的及时性、安全性、准确性做出保证。\n\n5.2 因不可抗力（如自然灾害、网络故障等）导致的服务中断或数据丢失，本平台不承担相关责任。\n\n5.3 用户自行承担使用本平台产生的风险，包括但不限于信息泄露、交易风险等。" />
+
+                <!-- 第六章 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="六、隐私政策"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:layout_marginTop="18dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="5dp"
+                    android:textColor="#555555"
+                    android:textSize="13sp"
+                    android:layout_marginTop="8dp"
+                    android:text="6.1 本平台重视用户隐私保护，仅收集必要的账户信息用于提供基础服务。\n\n6.2 用户的学号、姓名等信息将严格保密，不会向第三方透露或用于商业目的。\n\n6.3 除法律法规规定外，未经用户明确同意，平台不会向任何第三方共享用户的个人信息。" />
+
+                <!-- 第七章 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="七、协议修改与终止"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:layout_marginTop="18dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="5dp"
+                    android:textColor="#555555"
+                    android:textSize="13sp"
+                    android:layout_marginTop="8dp"
+                    android:text="7.1 本协议的解释权归吉林农业科技学院吉农头条开发团队所有。\n\n7.2 如有争议，双方应友好协商解决；协商不成的，可向吉林农业科技学院相关部门申请调解。\n\n7.3 本协议自发布之日起生效，最新更新日期：2026年4月。" />
+
+                <!-- 底部提示 -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:background="#EEEEEE"
+                    android:layout_marginTop="18dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="感谢您选择吉农头条，祝您使用愉快！"
+                    android:textSize="14sp"
+                    android:textColor="#4CAF50"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:layout_marginTop="16dp"
+                    android:paddingBottom="8dp" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

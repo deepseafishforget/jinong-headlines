@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7F0"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true">
+
+    <!-- 顶部绿色条 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="@drawable/bg_auth_gradient" />
+
+    <!-- 主内容区 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingHorizontal="28dp"
+            android:paddingTop="40dp"
+            android:paddingBottom="24dp">
+
+            <!-- Logo 区域 -->
+            <ImageView
+                android:src="@mipmap/xiaohui"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="吉农头条"
+                android:textColor="#2E7D32"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="吉林农业科技学院校园资讯平台"
+                android:textSize="13sp"
+                android:textColor="#999999"
+                android:layout_marginTop="4dp" />
+
+            <!-- 白色卡片表单 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_auth_card"
+                android:elevation="3dp"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:layout_marginTop="30dp">
+
+                <!-- 学号/手机号 -->
+                <EditText
+                    android:id="@+id/student_id_login"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="学号"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColorHint="#BBBBBB"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:background="@drawable/bg_auth_input" />
+
+                <!-- 密码 -->
+                <EditText
+                    android:id="@+id/password_login"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="密码"
+                    android:inputType="textPassword"
+                    android:maxLines="1"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColorHint="#BBBBBB"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:background="@drawable/bg_auth_input"
+                    android:layout_marginTop="12dp" />
+
+                <!-- 忘记密码 + 自动登录 -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <TextView
+                        android:id="@+id/forgetpassword"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="忘记密码？"
+                        android:textSize="13sp"
+                        android:textColor="#4CAF50"
+                        android:paddingVertical="4dp" />
+
+                    <CheckBox
+                        android:id="@+id/cb_auto_login"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="自动登录"
+                        android:layout_alignParentEnd="true"
+                        android:textSize="12sp"
+                        android:textColor="#888888"
+                        android:buttonTint="#4CAF50" />
+                </RelativeLayout>
+
+                <!-- 登录按钮 -->
+                <Button
+                    android:id="@+id/login_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="登 录"
+                    android:textColor="#FFFFFF"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_btn_primary_green"
+                    android:stateListAnimator="@null"
+                    android:layout_marginTop="16dp" />
+
+            </LinearLayout>
+
+            <!-- 去注册 -->
+            <TextView
+                android:id="@+id/register"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="还没有账号？立即注册 →"
+                android:textSize="14sp"
+                android:textColor="#4CAF50"
+                android:paddingVertical="6dp"
+                android:layout_marginTop="20dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

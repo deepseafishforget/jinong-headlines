@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:paddingHorizontal="32dp">
+
+    <ImageView
+        android:id="@+id/ev_icon"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:scaleType="fitCenter"
+        android:alpha="0.6" />
+
+    <TextView
+        android:id="@+id/ev_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="暂无数据"
+        android:textSize="14sp"
+        android:textColor="#999999"
+        android:layout_marginTop="16dp" />
+
+    <!-- 重试按钮 -->
+    <LinearLayout
+        android:id="@+id/ev_retry_btn"
+        android:layout_width="120dp"
+        android:layout_height="38dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@drawable/bg_btn_outline_green"
+        android:layout_marginTop="20dp"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:id="@+id/ev_retry_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="点击重试"
+            android:textSize="14sp"
+            android:textColor="#4CAF50" />
+    </LinearLayout>
+
+</LinearLayout>
